@@ -5,7 +5,7 @@
 	
 	<!-- Use the following for an Android Java extension, not needed otherwise -->
 	
-	<dependency name="devicelanguage" path="dependencies/devicelanguage" if="android" />
+	<dependency name="devicelanguage" path="project/devicelanguage" if="android" />
 	<android extension="com.devicelanguage.DeviceLanguage" />
 	
 </project>

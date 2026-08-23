@@ -1,0 +1,13 @@
+apply plugin: 'com.android.library' 
+ 
+android { 
+    namespace 'com.devicelanguage' 
+    compileSdk 34 
+ 
+    sourceSets { 
+        main { 
+            manifest.srcFile 'AndroidManifest.xml' 
+            java.srcDirs = ['src'] 
+        } 
+    } 
+} 
